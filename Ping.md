@@ -50,4 +50,4 @@ How long ping highlights will last, in game ticks.
 - Default: `160` (8 seconds)
 - Commands:
   - `/eyespy config ping lifetimeTicks` - Check the current ping lifetime.
-  - `/eyespy config ping lifetimeTicks<new range>` - Change the ping lifetime.
+  - `/eyespy config ping lifetimeTicks <new range>` - Change the ping lifetime.

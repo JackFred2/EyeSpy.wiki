@@ -17,3 +17,27 @@ For more information, see [[Ping]].
 When a spyglass is zoomed in, the player can now see the distance to the target, as well as the names of any mobs or blocks hovered over.
 
 For more information, see [[Rangefinder]].
+
+## Config
+
+Eye Spy's config is stored in a JSON5 file under your `config` folder.
+
+### Editing via command
+
+Server Operators can change config settings using the `/eyespy` command.
+
+### Editing via text editor
+
+Server administrators can change the config file with a text editor of their choice; changes will be watched and reloaded while the server is running.
+
+### Global Config Settings
+
+#### `$.maxRangeBlocks`
+
+Maximum range that pings and rangefinding will function at. This is capped by the world / server's render distance.
+- Options: `[16, 384]`
+- Default: `256`
+- Commands:
+  - `/eyespy config maxRangeBlocks` - Check the current maximum range.
+  - `/eyespy config maxRangeBlocks <new range>` - Change the maximum range to a new value.
+

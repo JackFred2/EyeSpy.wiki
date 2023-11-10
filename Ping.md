@@ -30,7 +30,7 @@ Whether a player needs to be zoomed in to ping with a spyglass, or whether just 
 - Default: `true`
 - Commands:
   - `/eyespy config ping requiresZoomIn` - Check if being zoomed in is required.
-  - `/eyespy config ping requiresZoomIn<true|false>` - Change whether being zoomed in is required.
+  - `/eyespy config ping requiresZoomIn <true|false>` - Change whether being zoomed in is required.
 
 #### `$.ping.notifyRangeBlocks`
 

@@ -1,6 +1,6 @@
 # Eye Spy
 
-Server-side mod that expands upon Minecraft's Spyglass.
+Server-side Minecraft mod that expands upon the Spyglass functionality.
 
 ## Ping
 
@@ -12,7 +12,7 @@ For more information, see [[Ping]].
 
 ## Rangefinder
 
-![A GIF showing the rangefinder added to spyglasses, indicating the distance and names of blocks and mobs hovered.](https://i.imgur.com/KnRJbPy.gif)
+![A GIF showing the rangefinder added to spyglasses, indicating the distance and names of blocks and mobs hovered.](https://i.imgur.com/J0gNrdu.gif)
 
 When a spyglass is zoomed in, the player can now see the distance to the target, as well as the names of any mobs or blocks hovered over.
 

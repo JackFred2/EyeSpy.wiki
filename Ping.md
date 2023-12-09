@@ -1,6 +1,6 @@
 ![A GIF showing the player pinging blocks and entities, with a flashing hazard ping on a creeper.](https://i.imgur.com/HgB8rsS.gif)
 
-Players can ping blocks and entities within range, which will show to nearby players. This is done by pressing the 'Swap Item With Offhand' hotkey, default `F`.
+Players can ping blocks and entities within range, which will show to nearby players. This is done by pressing the 'Swap Item With Offhand' hotkey, default `F`. Players can also install Eye Spy locally to gain a dedicated keybind instead, default `Z`.
 
 # Single Press
 

@@ -41,3 +41,13 @@ Whether to display the name of hovered entities in the rangefinder UI.
 - Commands:
   - `/eyespy config rangefinder showEntityName` - Check whether the rangefinder displays the entity name.
   - `/eyespy config rangefinder showEntityName <true|false>` - Change whether the rangefinder displays the entity name.
+
+#### `$.rangefinder.textScale`
+
+Modifier for the size of the rangefinder text.
+
+- Options: `[0.25, 2]` as a multiplier of the base size
+- Default: `1`
+- Commands:
+  - `/eyespy config rangefinder textScale` - Check the current rangefinder text scale multiplier.
+  - `/eyespy config rangefinder textScale<new range>` - Change the current rangefinder text scale multiplier.

@@ -51,3 +51,13 @@ How long ping highlights will last, in game ticks.
 - Commands:
   - `/eyespy config ping lifetimeTicks` - Check the current ping lifetime.
   - `/eyespy config ping lifetimeTicks <new range>` - Change the ping lifetime.
+
+#### `$.ping.maxPings`
+
+The maximum amount of pings a given player can have out at a given time.
+
+- Options: `[1, 32]`
+- Default: `5` 
+- Commands:
+  - `/eyespy config ping maxPings` - Check the current maximum ping count.
+  - `/eyespy config ping maxPings <new max>` - Change the current maximum ping count.

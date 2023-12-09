@@ -44,6 +44,8 @@ Whether to display the name of hovered entities in the rangefinder UI.
 
 #### `$.rangefinder.textScale`
 
+Version: 1.2.0+
+
 Modifier for the size of the rangefinder text.
 
 - Options: `[0.25, 2]` as a multiplier of the base size

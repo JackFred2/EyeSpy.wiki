@@ -60,6 +60,8 @@ How long ping highlights will last, in game ticks.
 
 #### `$.ping.maxPings`
 
+Version: 1.2.0+
+
 The maximum amount of pings a given player can have out at a given time.
 
 - Options: `[1, 32]`

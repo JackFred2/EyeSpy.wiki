@@ -12,16 +12,6 @@ Whether rangefinder functionality is enabled.
   - `/eyespy config rangefinder enabled` - Check if the rangefinder is enabled.
   - `/eyespy config rangefinder enabled <true|false>` - Change whether the rangefinder is enabled.
 
-#### `$.rangefinder.useColours`
-
-Whether the name display for blocks and entities should be coloured like the ping highlights.
-
-- Options: `true`, `false`
-- Default: `true`
-- Commands:
-  - `/eyespy config rangefinder useColours` - Check whether the rangefinder labels use colour.
-  - `/eyespy config rangefinder useColours <true|false>` - Change whether the rangefinder labels use colour.
-
 #### `$.rangefinder.showBlockName`
 
 Whether to display the name of hovered blocks in the rangefinder UI.
@@ -42,7 +32,23 @@ Whether to display the name of hovered entities in the rangefinder UI.
   - `/eyespy config rangefinder showEntityName` - Check whether the rangefinder displays the entity name.
   - `/eyespy config rangefinder showEntityName <true|false>` - Change whether the rangefinder displays the entity name.
 
+## Removed
+
+#### `$.rangefinder.useColours`
+
+**1.3.0+: Moved to [[Text]]**
+
+Whether the name display for blocks and entities should be coloured like the ping highlights.
+
+- Options: `true`, `false`
+- Default: `true`
+- Commands:
+  - `/eyespy config rangefinder useColours` - Check whether the rangefinder labels use colour.
+  - `/eyespy config rangefinder useColours <true|false>` - Change whether the rangefinder labels use colour.
+
 #### `$.rangefinder.textScale`
+
+**1.3.0+: Moved to [[Text]]**
 
 Version: 1.2.0+
 

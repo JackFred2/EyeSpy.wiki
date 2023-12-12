@@ -51,6 +51,8 @@ Maximum range that pings and rangefinding will function at. This is capped by th
 
 #### `$.loadChunks`
 
+Version: 1.3.2+
+
 Whether raycasting functions for pings and the rangefinder should load chunks if beyond the currently loaded. This can cause server lag.
 
 - Options: `true`, `false`

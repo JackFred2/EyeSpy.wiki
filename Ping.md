@@ -96,4 +96,4 @@ Whether to the distance from the player's eyes to the target is shown on pings.
 - Default: `true`
 - Commands:
   - `/eyespy config ping showDistanceText` - Check if the distance to the player is added to pings.
-  - `/eyespy config ping showDistanceText<true|false>` - Change whether the distance to the player is added to pings.
+  - `/eyespy config ping showDistanceText <true|false>` - Change whether the distance to the player is added to pings.

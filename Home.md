@@ -43,9 +43,19 @@ Server administrators can change the config file with a text editor of their cho
 #### `$.maxRangeBlocks`
 
 Maximum range that pings and rangefinding will function at. This is capped by the world / server's render distance.
-- Options: `[16, 384]`
+- Options: `[16, 512]` (1.3.1 and below: `[16, 384]`)
 - Default: `256`
 - Commands:
   - `/eyespy config maxRangeBlocks` - Check the current maximum range.
   - `/eyespy config maxRangeBlocks <new range>` - Change the maximum range to a new value.
+
+#### `$.loadChunks`
+
+Whether raycasting functions for pings and the rangefinder should load chunks if beyond the currently loaded. This can cause server lag.
+
+- Options: `true`, `false`
+- Default: `false`
+- Commands:
+  - `/eyespy config loadChunks` - Check whether new chunks are loaded when pinging / raycasting.
+  - `/eyespy config loadChunks <true|false>` - Change whether new chunks are loaded when pinging / raycasting.
 

@@ -69,3 +69,31 @@ The maximum amount of pings a given player can have out at a given time.
 - Commands:
   - `/eyespy config ping maxPings` - Check the current maximum ping count.
   - `/eyespy config ping maxPings <new max>` - Change the current maximum ping count.
+
+### Ping Text
+
+![Text describing what was pinged, and their distance](https://i.imgur.com/9kHi72t.png)
+
+Version: 1.3.0+
+
+Pings can have text displayed above the target, showing the same information as the [[Rangefinder]] feature.
+
+#### `$.ping.showDescriptionText`
+
+Whether to show the description of the target (entity or block name) as a line of text on pings.
+
+- Options: `true, false`
+- Default: `false`
+- Commands:
+  - `/eyespy config ping showDescriptionText` - Check if description text is added to pings.
+  - `/eyespy config ping showDescriptionText <true|false>` - Change whether description text is added to pings.
+
+#### `$.ping.showDistanceText`
+
+Whether to the distance from the player's eyes to the target is shown on pings.
+
+- Options: `true, false`
+- Default: `true`
+- Commands:
+  - `/eyespy config ping showDistanceText` - Check if the distance to the player is added to pings.
+  - `/eyespy config ping showDistanceText<true|false>` - Change whether the distance to the player is added to pings.

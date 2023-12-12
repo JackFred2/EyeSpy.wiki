@@ -12,6 +12,10 @@ Players can ping blocks and entities by pressing the 'Swap Item With Offhand' ke
 
 1.3.0+: Pings can now display a description of the target, with the same information as the rangefinder.
 
+### Client Install
+
+1.2.0+: Players can install Eye Spy locally in order to gain a client-side keybind for the ping feature, as well as to regain the swap hand functionality with the spyglass.
+
 For more information, see [[Ping]].
 
 ## Rangefinder

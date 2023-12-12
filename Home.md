@@ -8,6 +8,10 @@ Server-side Minecraft mod that expands upon the Spyglass functionality.
 
 Players can ping blocks and entities by pressing the 'Swap Item With Offhand' keybind, default `F`. They can also double press the key to trigger a flashing red hazard ping.
 
+![Text describing the ping's target](https://i.imgur.com/9kHi72t.png)
+
+1.3.0+: Pings can now display a description of the target, with the same information as the rangefinder.
+
 For more information, see [[Ping]].
 
 ## Rangefinder

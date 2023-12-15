@@ -129,7 +129,7 @@ The minimum size of the ping text as a factor of the base size when the viewing 
 
 #### `$.ping.requiresZoomIn`
 
-**1.3.4: Replaced with [`$.ping.pingRequirement`](Ping#$pingpingRequirement)
+**1.3.4: Replaced with [`$.ping.pingRequirement`](Ping#pingpingRequirement)
 
 Whether a player needs to be zoomed in to ping with a spyglass, or whether just holding one will allow functionality.
 

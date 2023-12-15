@@ -28,15 +28,20 @@ Whether ping functionality is enabled.
   - `/eyespy config ping enabled` - Check if pinging is enabled.
   - `/eyespy config ping enabled <true|false>` - Change whether pinging is enabled.
 
-#### `$.ping.requiresZoomIn`
+#### `$.ping.pingRequirement`
 
-Whether a player needs to be zoomed in to ping with a spyglass, or whether just holding one will allow functionality.
+Version: 1.3.4+
 
-- Options: `true`, `false`
-- Default: `true`
+What requirement there are to pinging.
+
+- Options: 
+  - `zoomed_with_spyglass` - The player needs to be zoomed in with a Spyglass to ping.
+  - `holding_spyglass` - The player needs to be holding a Spyglass to ping.
+  - `none` - If the player has the client mod installed, then they can ping with any or no item by pressing the keybind. If they don't have it installed, then they need to be holding a Spyglass.
+- Default: `zoomed_with_spyglass`
 - Commands:
-  - `/eyespy config ping requiresZoomIn` - Check if being zoomed in is required.
-  - `/eyespy config ping requiresZoomIn <true|false>` - Change whether being zoomed in is required.
+  - `/eyespy config ping pingRequirement` - Check the current ping requirements.
+  - `/eyespy config ping pingRequirement <zoomed_with_spyglass|holding_spyglass|none>` - Change the current ping requirements.
 
 #### `$.ping.notifyRangeBlocks`
 
@@ -50,7 +55,7 @@ The maximum distance within which nearby players will also be shown the ping.
 
 #### `$.ping.lifetimeTicks`
 
-How long ping highlights will last, in game ticks.
+How long ping highlights will last, in terms of [game ticks](https://minecraft.wiki/w/Tick).
 
 - Options: `[60, 400]` [3 seconds, 20 seconds]
 - Default: `160` (8 seconds)
@@ -97,3 +102,39 @@ Whether to the distance from the player's eyes to the target is shown on pings.
 - Commands:
   - `/eyespy config ping showDistanceText` - Check if the distance to the player is added to pings.
   - `/eyespy config ping showDistanceText <true|false>` - Change whether the distance to the player is added to pings.
+
+#### `$.ping.showPingerName`
+
+Version: 1.3.4+
+
+Whether to show the name of the player who pinged the target.
+
+- Options: `true, false`
+- Default: `true`
+- Commands:
+  - `/eyespy config ping showPingerName` - Check if the pinger's name is shown on ping text.
+  - `/eyespy config ping showPingerName <true|false>` - Change whether the pinger's name is shown on ping text.
+
+#### `$.ping.minimumScale`
+
+The minimum size of the ping text as a factor of the base size when the viewing player looks away from the ping. See also: [`$.text.textScale`](Text#texttextscale).
+
+- Options: `[0, 1]`
+- Default: `0.4`
+- Commands:
+  - `/eyespy config ping minimumScale` - Check the current ping text minimum scale factor.
+  - `/eyespy config ping minimumScale <new factor>` - Change the current ping text minimum scale factor.
+
+## Removed
+
+#### `$.ping.requiresZoomIn`
+
+**1.3.4: Replaced with [`$.ping.pingRequirement`](Ping#$pingpingRequirement)
+
+Whether a player needs to be zoomed in to ping with a spyglass, or whether just holding one will allow functionality.
+
+- Options: `true`, `false`
+- Default: `true`
+- Commands:
+  - `/eyespy config ping requiresZoomIn` - Check if being zoomed in is required.
+  - `/eyespy config ping requiresZoomIn <true|false>` - Change whether being zoomed in is required.
